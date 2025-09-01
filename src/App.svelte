@@ -46,7 +46,7 @@
   }
 </script>
 
-<h1>User Manager (Svelte + TypeScript CRUD)</h1>
+<h1>User Manager</h1>
 
 <form on:submit|preventDefault={saveUser} class="form">
   <input
